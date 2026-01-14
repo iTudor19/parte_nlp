@@ -1,0 +1,51 @@
+BiLSTM RESULTS - Subtask 1
+Data root: /Users/Tudor/Downloads/proiect_nlp
+Lang: eng
+Vocab size: 6636 (max=30000, min_freq=1)
+Max len: 160
+Emb dim: 300, Hidden: 192
+Batch: 32, Epochs: 30, LR: 0.0002, WD: 0.01
+Multi-label: False, Num labels: 2
+Freeze emb epochs: 2
+Use class weights (subtask1 only): True
+-----------------------------------------------------------------------------------------------
+
+[Epoch 01] train_loss=0.6759 | val_macro_f1=0.5806
+[Epoch 02] train_loss=0.6038 | val_macro_f1=0.6728
+[Epoch 03] train_loss=0.5320 | val_macro_f1=0.6902
+[Epoch 04] train_loss=0.4681 | val_macro_f1=0.6948
+[Epoch 05] train_loss=0.4212 | val_macro_f1=0.6916
+[Epoch 06] train_loss=0.3543 | val_macro_f1=0.6898
+[Epoch 07] train_loss=0.2892 | val_macro_f1=0.6855
+[Epoch 08] train_loss=0.2336 | val_macro_f1=0.6897
+[Epoch 09] train_loss=0.1905 | val_macro_f1=0.7009
+[Epoch 10] train_loss=0.1492 | val_macro_f1=0.6974
+[Epoch 11] train_loss=0.1121 | val_macro_f1=0.7169
+[Epoch 12] train_loss=0.0910 | val_macro_f1=0.7006
+[Epoch 13] train_loss=0.0695 | val_macro_f1=0.6951
+[Epoch 14] train_loss=0.0613 | val_macro_f1=0.7283
+[Epoch 15] train_loss=0.0359 | val_macro_f1=0.6902
+[Epoch 16] train_loss=0.0363 | val_macro_f1=0.7371
+[Epoch 17] train_loss=0.0384 | val_macro_f1=0.6893
+[Epoch 18] train_loss=0.0266 | val_macro_f1=0.6997
+[Epoch 19] train_loss=0.0225 | val_macro_f1=0.6977
+[Epoch 20] train_loss=0.0236 | val_macro_f1=0.7146
+[Epoch 21] train_loss=0.0155 | val_macro_f1=0.6998
+[Epoch 22] train_loss=0.0193 | val_macro_f1=0.7047
+[Epoch 23] train_loss=0.0183 | val_macro_f1=0.7211
+[Epoch 24] train_loss=0.0168 | val_macro_f1=0.7068
+[INFO] Early stopping triggered.
+
+-----------------------------------------------------------------------------------------------
+BEST VAL Macro-F1: 0.7371 (epoch 16)
+
+Classification Report (best epoch):
+               precision    recall  f1-score   support
+
+Non-Polarized       0.83      0.82      0.83       436
+    Polarized       0.64      0.66      0.65       209
+
+     accuracy                           0.77       645
+    macro avg       0.74      0.74      0.74       645
+ weighted avg       0.77      0.77      0.77       645
+

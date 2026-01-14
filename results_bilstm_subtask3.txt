@@ -1,0 +1,87 @@
+BiLSTM RESULTS - Subtask 3
+Data root: /Users/Tudor/Downloads/proiect_nlp
+Lang: eng
+Vocab size: 6636 (max=30000, min_freq=1)
+Max len: 160
+Emb dim: 300, Hidden: 192
+Batch: 32, Epochs: 30, LR: 0.0002, WD: 0.01
+Multi-label: True, Num labels: 6
+Freeze emb epochs: 2
+Use class weights (subtask1 only): False
+Threshold (global): 0.5
+Tune thresholds per-label: True
+Label names: stereotype, vilification, dehumanization, extreme_language, lack_of_empathy, invalidation
+-----------------------------------------------------------------------------------------------
+
+[Epoch 01] train_loss=1.1308 | val_macro_f1=0.2896
+[Epoch 02] train_loss=1.0980 | val_macro_f1=0.3635
+[Epoch 03] train_loss=1.0119 | val_macro_f1=0.3749
+[Epoch 04] train_loss=0.9293 | val_macro_f1=0.3778
+[Epoch 05] train_loss=0.8694 | val_macro_f1=0.3962
+[Epoch 06] train_loss=0.8023 | val_macro_f1=0.4000
+[Epoch 07] train_loss=0.7514 | val_macro_f1=0.3873
+[Epoch 08] train_loss=0.6966 | val_macro_f1=0.4095
+[Epoch 09] train_loss=0.6548 | val_macro_f1=0.3974
+[Epoch 10] train_loss=0.5959 | val_macro_f1=0.4036
+[Epoch 11] train_loss=0.5599 | val_macro_f1=0.3961
+[Epoch 12] train_loss=0.5299 | val_macro_f1=0.3970
+[Epoch 13] train_loss=0.5087 | val_macro_f1=0.3978
+[Epoch 14] train_loss=0.4774 | val_macro_f1=0.3986
+[Epoch 15] train_loss=0.4625 | val_macro_f1=0.3941
+[Epoch 16] train_loss=0.4404 | val_macro_f1=0.3944
+[Epoch 17] train_loss=0.4202 | val_macro_f1=0.3993
+[Epoch 18] train_loss=0.4060 | val_macro_f1=0.4045
+[Epoch 19] train_loss=0.3812 | val_macro_f1=0.3930
+[Epoch 20] train_loss=0.3581 | val_macro_f1=0.3879
+[Epoch 21] train_loss=0.3498 | val_macro_f1=0.3884
+[Epoch 22] train_loss=0.3327 | val_macro_f1=0.3844
+[Epoch 23] train_loss=0.3160 | val_macro_f1=0.3755
+[Epoch 24] train_loss=0.3043 | val_macro_f1=0.3734
+[INFO] Early stopping triggered.
+
+-----------------------------------------------------------------------------------------------
+BEST VAL Macro-F1 (threshold=0.5): 0.4095 (epoch 8)
+
+Classification Report (best epoch, global threshold):
+              precision    recall  f1-score   support
+
+           0       0.26      0.72      0.39        82
+           1       0.45      0.66      0.54       158
+           2       0.25      0.62      0.36        76
+           3       0.36      0.60      0.45       134
+           4       0.19      0.63      0.30        60
+           5       0.31      0.69      0.43       111
+
+   micro avg       0.31      0.65      0.42       621
+   macro avg       0.31      0.65      0.41       621
+weighted avg       0.33      0.65      0.43       621
+ samples avg       0.12      0.20      0.14       621
+
+
+-----------------------------------------------------------------------------------------------
+THRESHOLD TUNING (per-label on validation)
+Thresholds:
+  stereotype: 0.75
+  vilification: 0.35
+  dehumanization: 0.35
+  extreme_language: 0.20
+  lack_of_empathy: 0.10
+  invalidation: 0.30
+
+Macro-F1 with tuned thresholds: 0.4103
+
+Classification Report (tuned thresholds):
+              precision    recall  f1-score   support
+
+           0       0.34      0.41      0.37        82
+           1       0.44      0.61      0.51       158
+           2       0.30      0.50      0.38        76
+           3       0.35      0.69      0.47       134
+           4       0.22      0.43      0.29        60
+           5       0.33      0.68      0.44       111
+
+   micro avg       0.34      0.58      0.43       621
+   macro avg       0.33      0.55      0.41       621
+weighted avg       0.35      0.58      0.43       621
+ samples avg       0.14      0.19      0.15       621
+
